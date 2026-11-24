@@ -1,0 +1,38 @@
+{
+  "probe": "efficientnetb0_fw_probe1",
+  "date": "2026-05-26",
+  "model": "<PROJECT_ROOT>\\models\\efficientnetb0_drone_best.pth",
+  "dataset": "datasets/fixedwing (Roboflow 'fixed-UAV', Chongqing Univ.)",
+  "dataset_format": "YOLO",
+  "dataset_classes": [
+    "fixed-UAV"
+  ],
+  "step0_gate": "PASSED",
+  "step0_total_images": 370,
+  "step0_total_boxes": 462,
+  "step0_bbox_stats": {
+    "min_max_side": 40.5,
+    "median_max_side": 545.2,
+    "mean_max_side": 466.1,
+    "max_max_side": 640.0
+  },
+  "step1_gate": "PASSED",
+  "step1_leaked": 3,
+  "step1_novel": 459,
+  "step2_total_classified": 459,
+  "step2_predictions": {
+    "fixed_wing": 421,
+    "rotary_wing": 38,
+    "unknown": 0
+  },
+  "step2_fw_recall": 91.72,
+  "step2_unknown_fired": false,
+  "step2_confidence_stats": {
+    "min": 0.5058,
+    "median": 0.9972,
+    "mean": 0.9621,
+    "max": 1.0
+  },
+  "step3_verdict": "FW generalises",
+  "step3_unknown_dead": true
+}

@@ -1,0 +1,10 @@
+Cross-domain score-overlap / calibration audit (2026-06-07)
+cross-source drones n=4541  mean=0.963  median=0.999
+cross-domain birds  n=78    mean=0.382  median=0.089
+ECE (combined) = 0.032  (LOW -> not uniform miscalibration)
+birds passing as drone @0.5  = 37.2%
+birds passing as drone @0.837 = 28.2%
+birds scored >0.9 (confidently 'drone') = 20/78 (26%)
+Finding: failure is BIMODAL (a hard tail of novel birds in the confident-drone
+region), not uniform miscalibration -> explains why no single threshold fixes it
+and why suppression swings +/-9% across seeds. See figures/fig9_score_overlap.png

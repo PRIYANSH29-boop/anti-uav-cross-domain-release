@@ -1,0 +1,3 @@
+{"dataset":"Anti-UAV (RGB, zero-shot)","n_frames":11243,"mAP50":0.551,"mAP50_95":0.1565,
+ "size_stratified_recall":{"0-20":[0.0,5],"20-40":[0.428,369],"40-80":[0.513,4517],"80-160":[0.738,6075],"160-inf":[0.96,277]},
+ "reference_DUT_mAP50":0.507,"eval_convention":{"imgsz":960,"nms_iou":0.6,"conf":0.001}}

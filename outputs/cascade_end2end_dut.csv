@@ -1,0 +1,16 @@
+metric,value,note
+GT drones (DUT test),2245,2200 frames; run 2026-09-10 on Colab A100; full json on Drive UAV_publication_2026/outputs/cascade_end2end_dut.json
+Detector recall @conf 0.001 (paper convention),0.564,
+Detector-alone recall @conf 0.25,0.484,missed 1158 of 2245 (this is the paper's 0.483)
+Detector-alone false alarms / frame @conf 0.25,0.318,700 on 2200 frames
+END-TO-END recall (verifier @0.5),0.479,missed 1170 of 2245; verifier removed 12 detector TPs (1.1%)
+END-TO-END false alarms / frame (verifier @0.5),0.300,661 survive of 700 (5.6% suppressed)
+Classifier split of surviving TPs (@0.5),"fixed_wing 12, rotary_wing 1063, unknown 0",
+END-TO-END recall (verifier @0.837),0.469,missed 1191 of 2245; verifier removed 33 detector TPs (3.0%)
+END-TO-END false alarms / frame (verifier @0.837),0.285,627 survive of 700 (10.4% suppressed)
+Classifier split of surviving TPs (@0.837),"fixed_wing 12, rotary_wing 1042, unknown 0",
+size_bin_0-20px,GT 229; det@.25 0.057; e2e@0.5 0.039; e2e@0.837 0.039,
+size_bin_20-40px,GT 868; det@.25 0.209; e2e@0.5 0.202; e2e@0.837 0.185,
+size_bin_40-80px,GT 449; det@.25 0.639; e2e@0.5 0.639; e2e@0.837 0.635,
+size_bin_80-160px,GT 387; det@.25 0.853; e2e@0.5 0.850; e2e@0.837 0.842,
+size_bin_160+px,GT 312; det@.25 0.885; e2e@0.5 0.881; e2e@0.837 0.875,

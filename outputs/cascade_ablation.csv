@@ -1,0 +1,5 @@
+config,false_alarms_bird_set,false_alarm_suppression_pct,real_drones_kept_pct,real_drone_cost_pct,threshold
+detector_alone,64,0.0,100.0,0.0,0.5
+full_cascade,22,65.62,100.00,0.00,0.5
+detector_alone,64,0.0,100.0,0.0,0.837
+full_cascade,17,73.44,100.00,0.00,0.837

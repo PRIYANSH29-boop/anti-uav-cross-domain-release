@@ -1,0 +1,83 @@
+image,crop_file,det_idx,conf,x1,y1,x2,y2,bird_overlap,best_iou_to_bird,best_label,min_hamming_to_A,is_leak,valcnn_score,suppressed_at_0_5,suppressed_at_operating
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\0.jpg,106_106_0__det0_conf0.58.jpg,0,0.5808,1511.09,1215.94,1554.21,1248.87,1,0.8649,crow,4,1,,,
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\1.jpg,106_106_1__det0_conf0.51.jpg,0,0.5079,1521.39,1223.15,1564.42,1254.24,1,0.8967,crow,4,1,,,
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\13.jpg,106_106_13__det0_conf0.59.jpg,0,0.5861,1673.87,1263.60,1709.63,1288.11,1,0.6716,crow,10,0,0.22610124945640564,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\15.jpg,106_106_15__det0_conf0.55.jpg,0,0.5450,1700.06,1261.53,1737.44,1288.07,1,0.6615,crow,10,0,0.06645967066287994,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\15.jpg,106_106_15__det1_conf0.30.jpg,1,0.2977,1700.57,1255.97,1737.21,1284.14,1,0.7406,crow,10,0,0.48945656418800354,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\17.jpg,106_106_17__det0_conf0.66.jpg,0,0.6564,1728.90,1267.68,1767.90,1290.00,1,0.6418,crow,10,0,0.00028044430655427277,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\21.jpg,106_106_21__det0_conf0.61.jpg,0,0.6135,1780.03,1279.18,1811.53,1299.34,1,0.4867,crow,16,0,0.00175999547354877,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\28.jpg,106_106_28__det0_conf0.60.jpg,0,0.5978,1867.20,1287.92,1901.18,1309.27,1,0.5562,crow,12,0,3.0511063187077525e-07,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\29.jpg,106_106_29__det0_conf0.61.jpg,0,0.6053,1878.48,1287.82,1911.05,1311.02,1,0.5792,crow,10,0,0.08882202953100204,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\3.jpg,106_106_3__det0_conf0.68.jpg,0,0.6822,1543.12,1237.18,1580.96,1265.35,1,0.7985,crow,12,0,2.865841253196777e-08,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\32.jpg,106_106_32__det0_conf0.50.jpg,0,0.4971,1912.78,1287.98,1942.73,1309.52,1,0.4944,crow,12,0,0.8392908573150635,0,0
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\34.jpg,106_106_34__det0_conf0.53.jpg,0,0.5344,1934.61,1287.86,1966.79,1312.13,1,0.5930,crow,10,0,0.0163058340549469,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\35.jpg,106_106_35__det0_conf0.54.jpg,0,0.5372,1943.58,1287.54,1981.70,1317.30,1,0.7928,crow,8,0,3.6807850847253576e-05,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\44.jpg,106_106_44__det0_conf0.67.jpg,0,0.6673,2024.99,1308.45,2060.97,1330.91,1,0.6190,crow,12,0,2.3749655611027265e-06,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\46.jpg,106_106_46__det0_conf0.57.jpg,0,0.5733,2036.98,1319.84,2072.80,1339.33,1,0.5212,crow,6,0,0.9982062578201294,0,0
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\47.jpg,106_106_47__det0_conf0.59.jpg,0,0.5873,2038.14,1319.88,2074.37,1341.04,1,0.5875,crow,14,0,5.7630099945527036e-06,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\50.jpg,106_106_50__det0_conf0.45.jpg,0,0.4452,2056.26,1319.99,2083.37,1342.12,1,0.4561,crow,8,0,0.9951969981193542,0,0
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\54.jpg,106_106_54__det0_conf0.42.jpg,0,0.4176,2057.80,1326.09,2096.23,1352.08,1,0.5630,crow,6,0,0.9334293007850647,0,0
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\54.jpg,106_106_54__det1_conf0.28.jpg,1,0.2777,2058.18,1319.98,2095.73,1347.17,1,0.7165,crow,12,0,0.03595627099275589,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\55.jpg,106_106_55__det0_conf0.45.jpg,0,0.4526,2064.67,1330.07,2096.89,1352.18,1,0.5022,crow,6,0,1.7891255765789538e-06,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\56.jpg,106_106_56__det0_conf0.58.jpg,0,0.5805,2061.75,1330.80,2091.42,1352.09,1,0.4840,crow,10,0,6.560047616233078e-09,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\58.jpg,106_106_58__det0_conf0.53.jpg,0,0.5324,2063.20,1330.23,2092.35,1352.12,1,0.4850,crow,12,0,0.9418210387229919,0,0
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\59.jpg,106_106_59__det0_conf0.54.jpg,0,0.5446,2059.57,1329.68,2087.37,1352.06,1,0.4056,crow,8,0,0.9531808495521545,0,0
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\60.jpg,106_106_60__det0_conf0.56.jpg,0,0.5628,2056.69,1326.83,2088.89,1352.08,1,0.3676,crow,12,0,0.00014248483057599515,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\61.jpg,106_106_61__det0_conf0.49.jpg,0,0.4947,2054.23,1325.15,2091.64,1352.08,1,0.6206,crow,10,0,1.223435106112447e-06,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\61.jpg,106_106_61__det1_conf0.39.jpg,1,0.3866,2054.84,1319.96,2091.10,1348.16,1,0.6938,crow,12,0,1.5410349078592844e-05,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\62.jpg,106_106_62__det0_conf0.59.jpg,0,0.5883,2049.64,1329.40,2091.43,1352.65,1,0.6705,crow,8,0,0.6225852370262146,0,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\65.jpg,106_106_65__det0_conf0.58.jpg,0,0.5846,2047.29,1339.25,2076.08,1356.35,1,0.3771,crow,10,0,5.88601278650458e-06,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\67.jpg,106_106_67__det0_conf0.51.jpg,0,0.5084,2044.92,1337.88,2072.19,1354.73,1,0.3520,crow,10,0,0.9852370619773865,0,0
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\70.jpg,106_106_70__det0_conf0.62.jpg,0,0.6205,2042.18,1337.32,2075.53,1358.71,1,0.5467,crow,14,0,8.331743401868152e-07,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\76.jpg,106_106_76__det0_conf0.51.jpg,0,0.5082,2049.41,1348.64,2078.14,1363.81,1,0.3341,crow,8,0,0.481670618057251,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\77.jpg,106_106_77__det0_conf0.61.jpg,0,0.6081,2052.20,1344.36,2082.16,1363.06,1,0.4294,crow,12,0,2.850548662536312e-05,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\81.jpg,106_106_81__det0_conf0.42.jpg,0,0.4224,2064.14,1358.56,2095.22,1376.50,1,0.4273,crow,14,0,1.7096576243602613e-07,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\81.jpg,106_106_81__det1_conf0.32.jpg,1,0.3192,2062.35,1351.92,2098.98,1379.33,1,0.7057,crow,8,0,1.056545261235442e-05,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\83.jpg,106_106_83__det0_conf0.34.jpg,0,0.3405,2070.19,1351.96,2100.86,1376.23,1,0.5705,crow,12,0,0.8879972100257874,0,0
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\83.jpg,106_106_83__det1_conf0.28.jpg,1,0.2759,2073.06,1358.94,2101.16,1375.68,1,0.3607,crow,10,0,0.001600095652975142,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\85.jpg,106_106_85__det0_conf0.43.jpg,0,0.4258,2078.75,1351.92,2107.08,1375.54,1,0.5129,crow,6,0,0.15582112967967987,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\106\106\86.jpg,106_106_86__det0_conf0.39.jpg,0,0.3856,2083.22,1351.95,2112.16,1377.10,1,0.5578,crow,10,0,0.0008928494644351304,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\1003.jpg,12_12_1003__det0_conf0.33.jpg,0,0.3279,3236.89,1504.05,3348.69,1582.95,0,0.0000,,16,0,0.6602588295936584,0,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\1021.jpg,12_12_1021__det0_conf0.40.jpg,0,0.3980,2697.91,1918.23,2783.50,1942.61,1,0.1677,hawk,14,0,0.006930720526725054,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\1022.jpg,12_12_1022__det0_conf0.59.jpg,0,0.5857,2682.95,1917.95,2756.31,1939.49,1,0.1270,hawk,8,0,0.024997368454933167,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\1026.jpg,12_12_1026__det0_conf0.34.jpg,0,0.3366,2616.57,1895.25,2686.09,1941.12,1,0.2562,hawk,12,0,5.0546146667329594e-05,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\1035.jpg,12_12_1035__det0_conf0.56.jpg,0,0.5558,2414.74,1844.55,2508.02,1913.18,1,0.4107,hawk,10,0,0.07002817839384079,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\1047.jpg,12_12_1047__det0_conf0.34.jpg,0,0.3411,1854.16,1505.82,1901.59,1556.64,0,0.0000,,12,0,0.00036528793862089515,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\1053.jpg,12_12_1053__det0_conf0.33.jpg,0,0.3314,1809.35,1359.31,1849.78,1394.49,0,0.0000,,14,0,4.529573288891697e-06,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\1059.jpg,12_12_1059__det0_conf0.32.jpg,0,0.3185,1270.82,659.10,1296.24,680.11,0,0.0000,,6,0,0.9955412745475769,0,0
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\1063.jpg,12_12_1063__det0_conf0.51.jpg,0,0.5079,1950.22,1454.69,2029.79,1564.02,1,0.5367,hawk,14,0,0.4909864664077759,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\1066.jpg,12_12_1066__det0_conf0.56.jpg,0,0.5607,1907.45,1442.99,1990.73,1535.85,1,0.5003,hawk,8,0,0.3052588701248169,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\1067.jpg,12_12_1067__det0_conf0.40.jpg,0,0.4019,1883.33,1424.32,1976.55,1541.02,1,0.7038,hawk,8,0,1.0946335351036396e-05,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\1070.jpg,12_12_1070__det0_conf0.39.jpg,0,0.3908,1862.36,1401.21,1932.71,1483.82,1,0.3760,hawk,10,0,0.7886912226676941,0,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\1073.jpg,12_12_1073__det0_conf0.62.jpg,0,0.6212,1816.15,1349.09,1895.64,1470.60,1,0.4404,hawk,10,0,0.045585766434669495,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\1074.jpg,12_12_1074__det0_conf0.48.jpg,0,0.4820,1804.63,1380.39,1876.88,1445.28,1,0.3033,hawk,10,0,0.024343566969037056,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\1087.jpg,12_12_1087__det0_conf0.75.jpg,0,0.7452,1567.49,1337.12,1686.68,1499.74,1,0.6083,hawk,10,0,0.1136750653386116,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\1089.jpg,12_12_1089__det0_conf0.49.jpg,0,0.4876,1557.84,1369.15,1638.52,1492.17,1,0.5775,hawk,8,0,0.8146524429321289,0,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\1100.jpg,12_12_1100__det0_conf0.58.jpg,0,0.5787,1442.88,1533.02,1562.10,1607.75,1,0.5279,hawk,12,0,4.667831308324821e-05,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\1102.jpg,12_12_1102__det0_conf0.44.jpg,0,0.4395,1435.23,1565.53,1552.27,1648.76,1,0.5724,hawk,8,0,3.326703563288902e-06,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\1104.jpg,12_12_1104__det0_conf0.57.jpg,0,0.5651,1430.65,1596.39,1540.93,1667.26,1,0.4592,hawk,12,0,0.03268399462103844,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\1105.jpg,12_12_1105__det0_conf0.57.jpg,0,0.5736,1431.21,1600.30,1539.22,1689.32,1,0.5603,hawk,14,0,0.6617693305015564,0,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\1106.jpg,12_12_1106__det0_conf0.58.jpg,0,0.5780,1427.81,1609.44,1540.27,1714.22,1,0.6867,hawk,12,0,0.9805247783660889,0,0
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\1107.jpg,12_12_1107__det0_conf0.45.jpg,0,0.4482,1424.82,1617.34,1554.96,1735.46,1,0.8892,hawk,10,0,0.9628792405128479,0,0
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\1108.jpg,12_12_1108__det0_conf0.47.jpg,0,0.4653,1433.78,1631.37,1557.32,1763.50,1,0.7946,hawk,10,0,0.6563255190849304,0,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\1109.jpg,12_12_1109__det0_conf0.55.jpg,0,0.5486,1437.09,1627.03,1569.60,1798.65,1,0.6625,hawk,12,0,0.4279376268386841,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\643.jpg,12_12_643__det0_conf0.57.jpg,0,0.5732,2461.81,1804.72,2529.91,1852.13,1,0.2567,hawk,12,0,3.183170917964162e-07,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\657.jpg,12_12_657__det0_conf0.31.jpg,0,0.3080,2752.93,1815.10,2827.57,1847.16,1,0.1923,hawk,14,0,0.019087424501776695,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\12\12\982.jpg,12_12_982__det0_conf0.28.jpg,0,0.2773,3240.17,1501.96,3350.38,1580.14,0,0.0000,,20,0,0.7218441367149353,0,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\14\14\546.jpg,14_14_546__det0_conf0.26.jpg,0,0.2563,989.70,1467.25,1130.06,1511.52,0,0.0606,hawk,12,0,0.985183835029602,0,0
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\14\14\625.jpg,14_14_625__det0_conf0.38.jpg,0,0.3763,1693.67,786.65,1720.55,808.14,1,0.6518,hawk,10,0,0.4319010376930237,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\14\14\626.jpg,14_14_626__det0_conf0.26.jpg,0,0.2641,1717.41,775.15,1746.06,798.44,1,0.8815,hawk,12,0,2.583863079053117e-06,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\14\14\627.jpg,14_14_627__det0_conf0.38.jpg,0,0.3832,1742.20,773.29,1768.31,789.85,1,0.6402,hawk,8,0,0.08897335082292557,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\36\36\0.jpg,36_36_0__det0_conf0.44.jpg,0,0.4408,2135.19,742.65,2170.38,764.97,1,0.6527,wild bird,6,0,0.999785840511322,0,0
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\36\36\1.jpg,36_36_1__det0_conf0.49.jpg,0,0.4922,2139.75,755.40,2170.73,776.54,1,0.6237,wild bird,12,0,0.9098058342933655,0,0
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\36\36\13.jpg,36_36_13__det0_conf0.43.jpg,0,0.4265,2171.00,903.81,2201.68,924.70,1,0.7783,wild bird,8,0,0.9999370574951172,0,0
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\36\36\14.jpg,36_36_14__det0_conf0.31.jpg,0,0.3065,2176.30,916.77,2200.88,936.18,1,0.6618,wild bird,8,0,0.9975069165229797,0,0
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\36\36\16.jpg,36_36_16__det0_conf0.40.jpg,0,0.4032,2175.66,935.79,2211.67,956.87,1,0.4947,wild bird,10,0,0.9539948105812073,0,0
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\36\36\19.jpg,36_36_19__det0_conf0.36.jpg,0,0.3558,2181.10,966.86,2208.25,982.87,1,0.7345,wild bird,8,0,0.9999669790267944,0,0
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\36\36\3.jpg,36_36_3__det0_conf0.55.jpg,0,0.5499,2145.83,785.55,2179.79,808.34,1,0.7367,wild bird,8,0,9.515078858157722e-08,1,1
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\36\36\6.jpg,36_36_6__det0_conf0.45.jpg,0,0.4542,2154.47,820.77,2186.71,842.11,1,0.5524,wild bird,2,1,,,
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\36\36\64.jpg,36_36_64__det0_conf0.29.jpg,0,0.2877,3497.39,955.50,3550.78,996.18,0,0.0608,wild bird,10,0,0.9405623078346252,0,0
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\36\36\65.jpg,36_36_65__det0_conf0.40.jpg,0,0.3978,2196.33,1232.23,2228.66,1254.86,1,0.3826,wild bird,6,0,0.9993516802787781,0,0
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\36\36\7.jpg,36_36_7__det0_conf0.46.jpg,0,0.4588,2157.83,837.00,2186.95,854.79,1,0.5931,wild bird,8,0,0.9975031018257141,0,0
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\36\36\78.jpg,36_36_78__det0_conf0.32.jpg,0,0.3201,2198.13,1312.29,2230.21,1334.94,1,0.4405,wild bird,6,0,0.999907374382019,0,0
+<PROJECT_ROOT>\datasets\crossdomain_bird_test\images\36\36\96.jpg,36_36_96__det0_conf0.30.jpg,0,0.3003,2211.26,1400.33,2245.88,1426.58,1,0.3928,wild bird,4,1,,,

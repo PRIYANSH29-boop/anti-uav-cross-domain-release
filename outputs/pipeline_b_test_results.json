@@ -1,0 +1,297 @@
+[
+  {
+    "image": "C1_fixed_wing.jpg",
+    "size": "640x765",
+    "inference_ms": 825,
+    "total_detections": 0,
+    "suppressed": 0,
+    "confirmed": 0,
+    "drones": []
+  },
+  {
+    "image": "C2_racing_drone.jpg",
+    "size": "640x427",
+    "inference_ms": 481,
+    "total_detections": 1,
+    "suppressed": 0,
+    "confirmed": 1,
+    "drones": [
+      {
+        "box": {
+          "x1": 32,
+          "y1": 3,
+          "x2": 637,
+          "y2": 418
+        },
+        "det_confidence": 0.4038083553314209,
+        "val_score": 0.9759,
+        "type": "rotary_wing",
+        "type_confidence": 0.877,
+        "type_probs": {
+          "fixed_wing": 0.0926,
+          "rotary_wing": 0.877,
+          "unknown": 0.0304
+        },
+        "threat_level": "HIGH",
+        "threat_score": 0.7756,
+        "threat_factors": {
+          "type_score": 0.7,
+          "proximity": 1.0,
+          "movement": 0.5,
+          "base_score": 0.755,
+          "raw_score": 0.755,
+          "final_score": 0.7756
+        }
+      }
+    ]
+  },
+  {
+    "image": "D1_quadcopter_sky.jpg",
+    "size": "640x427",
+    "inference_ms": 330,
+    "total_detections": 1,
+    "suppressed": 0,
+    "confirmed": 1,
+    "drones": [
+      {
+        "box": {
+          "x1": 187,
+          "y1": 91,
+          "x2": 563,
+          "y2": 246
+        },
+        "det_confidence": 0.8254770040512085,
+        "val_score": 0.9999,
+        "type": "rotary_wing",
+        "type_confidence": 0.8022,
+        "type_probs": {
+          "fixed_wing": 0.1888,
+          "rotary_wing": 0.8022,
+          "unknown": 0.009
+        },
+        "threat_level": "HIGH",
+        "threat_score": 0.7756,
+        "threat_factors": {
+          "type_score": 0.7,
+          "proximity": 1.0,
+          "movement": 0.5,
+          "base_score": 0.755,
+          "raw_score": 0.755,
+          "final_score": 0.7756
+        }
+      }
+    ]
+  },
+  {
+    "image": "D2_drone_cloudy.jpg",
+    "size": "640x640",
+    "inference_ms": 555,
+    "total_detections": 1,
+    "suppressed": 0,
+    "confirmed": 1,
+    "drones": [
+      {
+        "box": {
+          "x1": 18,
+          "y1": 8,
+          "x2": 618,
+          "y2": 519
+        },
+        "det_confidence": 0.6794432997703552,
+        "val_score": 0.792,
+        "type": "fixed_wing",
+        "type_confidence": 0.9545,
+        "type_probs": {
+          "fixed_wing": 0.9545,
+          "rotary_wing": 0.0425,
+          "unknown": 0.003
+        },
+        "threat_level": "MEDIUM",
+        "threat_score": 0.6457,
+        "threat_factors": {
+          "type_score": 0.5,
+          "proximity": 1.0,
+          "movement": 0.5,
+          "base_score": 0.675,
+          "raw_score": 0.675,
+          "final_score": 0.6457
+        }
+      }
+    ]
+  },
+  {
+    "image": "D3_drone_trees.jpg",
+    "size": "640x427",
+    "inference_ms": 391,
+    "total_detections": 1,
+    "suppressed": 0,
+    "confirmed": 1,
+    "drones": [
+      {
+        "box": {
+          "x1": 73,
+          "y1": 92,
+          "x2": 526,
+          "y2": 297
+        },
+        "det_confidence": 0.7847216725349426,
+        "val_score": 0.9987,
+        "type": "rotary_wing",
+        "type_confidence": 0.9485,
+        "type_probs": {
+          "fixed_wing": 0.0364,
+          "rotary_wing": 0.9485,
+          "unknown": 0.0151
+        },
+        "threat_level": "HIGH",
+        "threat_score": 0.7756,
+        "threat_factors": {
+          "type_score": 0.7,
+          "proximity": 1.0,
+          "movement": 0.5,
+          "base_score": 0.755,
+          "raw_score": 0.755,
+          "final_score": 0.7756
+        }
+      }
+    ]
+  },
+  {
+    "image": "D4_drone_close.jpg",
+    "size": "640x427",
+    "inference_ms": 357,
+    "total_detections": 1,
+    "suppressed": 0,
+    "confirmed": 1,
+    "drones": [
+      {
+        "box": {
+          "x1": 4,
+          "y1": 115,
+          "x2": 628,
+          "y2": 299
+        },
+        "det_confidence": 0.8387376070022583,
+        "val_score": 0.9997,
+        "type": "rotary_wing",
+        "type_confidence": 0.9814,
+        "type_probs": {
+          "fixed_wing": 0.0107,
+          "rotary_wing": 0.9814,
+          "unknown": 0.0079
+        },
+        "threat_level": "HIGH",
+        "threat_score": 0.7756,
+        "threat_factors": {
+          "type_score": 0.7,
+          "proximity": 1.0,
+          "movement": 0.5,
+          "base_score": 0.755,
+          "raw_score": 0.755,
+          "final_score": 0.7756
+        }
+      }
+    ]
+  },
+  {
+    "image": "FP1_bird_flying.jpg",
+    "size": "640x427",
+    "inference_ms": 351,
+    "total_detections": 1,
+    "suppressed": 0,
+    "confirmed": 1,
+    "drones": [
+      {
+        "box": {
+          "x1": 0,
+          "y1": 0,
+          "x2": 622,
+          "y2": 427
+        },
+        "det_confidence": 0.43122923374176025,
+        "val_score": 0.9985,
+        "type": "rotary_wing",
+        "type_confidence": 0.9521,
+        "type_probs": {
+          "fixed_wing": 0.0365,
+          "rotary_wing": 0.9521,
+          "unknown": 0.0114
+        },
+        "threat_level": "HIGH",
+        "threat_score": 0.7756,
+        "threat_factors": {
+          "type_score": 0.7,
+          "proximity": 1.0,
+          "movement": 0.5,
+          "base_score": 0.755,
+          "raw_score": 0.755,
+          "final_score": 0.7756
+        }
+      }
+    ]
+  },
+  {
+    "image": "FP2_bird_flock.jpg",
+    "size": "640x427",
+    "inference_ms": 275,
+    "total_detections": 0,
+    "suppressed": 0,
+    "confirmed": 0,
+    "drones": []
+  },
+  {
+    "image": "FP3_airplane.jpg",
+    "size": "640x480",
+    "inference_ms": 494,
+    "total_detections": 1,
+    "suppressed": 0,
+    "confirmed": 1,
+    "drones": [
+      {
+        "box": {
+          "x1": 12,
+          "y1": 124,
+          "x2": 599,
+          "y2": 271
+        },
+        "det_confidence": 0.7942584753036499,
+        "val_score": 0.9996,
+        "type": "fixed_wing",
+        "type_confidence": 0.9751,
+        "type_probs": {
+          "fixed_wing": 0.9751,
+          "rotary_wing": 0.0207,
+          "unknown": 0.0043
+        },
+        "threat_level": "MEDIUM",
+        "threat_score": 0.6457,
+        "threat_factors": {
+          "type_score": 0.5,
+          "proximity": 1.0,
+          "movement": 0.5,
+          "base_score": 0.675,
+          "raw_score": 0.675,
+          "final_score": 0.6457
+        }
+      }
+    ]
+  },
+  {
+    "image": "FP4_kite.jpg",
+    "size": "640x480",
+    "inference_ms": 332,
+    "total_detections": 0,
+    "suppressed": 0,
+    "confirmed": 0,
+    "drones": []
+  },
+  {
+    "image": "FP5_empty_sky.jpg",
+    "size": "640x427",
+    "inference_ms": 278,
+    "total_detections": 0,
+    "suppressed": 0,
+    "confirmed": 0,
+    "drones": []
+  }
+]

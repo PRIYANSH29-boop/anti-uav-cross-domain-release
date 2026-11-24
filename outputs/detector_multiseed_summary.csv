@@ -1,0 +1,3 @@
+metric,mean,std,n_seeds,seeds
+in_domain_mAP50,0.971,0.002,3,7/42/123
+dut_zeroshot_mAP50,0.521,0.016,3,7/42/123

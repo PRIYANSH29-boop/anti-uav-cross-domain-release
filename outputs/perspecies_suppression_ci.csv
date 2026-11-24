@@ -1,0 +1,5 @@
+species,n,supp_at_0.5_pct,ci95_lo,ci95_hi,supp_at_0.837_pct,ci95_lo_837,ci95_hi_837
+hawk,26,73.1,54,86,88.5,71,96
+crow,36,75.0,59,86,77.8,62,88
+wild bird,11,9.1,2,38,9.1,2,38
+anchor_all,78,62.8,52,73,71.8,61,81

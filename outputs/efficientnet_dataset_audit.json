@@ -1,0 +1,433 @@
+{
+  "dataset_root": "<PROJECT_ROOT>\\_archive_pre_session10\\datasets\\drone_type_crops",
+  "phash_hamming_threshold": 5,
+  "structure": {
+    "train": {
+      "fixed_wing": {
+        "path": "<PROJECT_ROOT>\\_archive_pre_session10\\datasets\\drone_type_crops\\train\\fixed_wing",
+        "n": 980
+      },
+      "rotary_wing": {
+        "path": "<PROJECT_ROOT>\\_archive_pre_session10\\datasets\\drone_type_crops\\train\\rotary_wing",
+        "n": 3228
+      },
+      "unknown": {
+        "path": "<PROJECT_ROOT>\\_archive_pre_session10\\datasets\\drone_type_crops\\train\\unknown",
+        "n": null
+      }
+    },
+    "val": {
+      "fixed_wing": {
+        "path": "<PROJECT_ROOT>\\_archive_pre_session10\\datasets\\drone_type_crops\\val\\fixed_wing",
+        "n": 284
+      },
+      "rotary_wing": {
+        "path": "<PROJECT_ROOT>\\_archive_pre_session10\\datasets\\drone_type_crops\\val\\rotary_wing",
+        "n": 913
+      },
+      "unknown": {
+        "path": "<PROJECT_ROOT>\\_archive_pre_session10\\datasets\\drone_type_crops\\val\\unknown",
+        "n": null
+      }
+    },
+    "test": {
+      "fixed_wing": {
+        "path": "<PROJECT_ROOT>\\_archive_pre_session10\\datasets\\drone_type_crops\\test\\fixed_wing",
+        "n": 135
+      },
+      "rotary_wing": {
+        "path": "<PROJECT_ROOT>\\_archive_pre_session10\\datasets\\drone_type_crops\\test\\rotary_wing",
+        "n": 457
+      },
+      "unknown": {
+        "path": "<PROJECT_ROOT>\\_archive_pre_session10\\datasets\\drone_type_crops\\test\\unknown",
+        "n": null
+      }
+    }
+  },
+  "grand_total": 5997,
+  "quarantine": {
+    "dir": "<PROJECT_ROOT>\\_archive_pre_session10\\datasets\\drone_type_crops\\_quarantine_cross_split_dupes",
+    "jpg_count": 16,
+    "log_rows_incl_header": 17
+  },
+  "class_balance": {
+    "train": {
+      "fw": 980,
+      "rw": 3228,
+      "fw_frac": 0.23288973384030418,
+      "rw_frac": 0.7671102661596958,
+      "rw_over_fw_ratio": 3.293877551020408
+    },
+    "val": {
+      "fw": 284,
+      "rw": 913,
+      "fw_frac": 0.23725981620718462,
+      "rw_frac": 0.7627401837928154,
+      "rw_over_fw_ratio": 3.214788732394366
+    },
+    "test": {
+      "fw": 135,
+      "rw": 457,
+      "fw_frac": 0.22804054054054054,
+      "rw_frac": 0.7719594594594594,
+      "rw_over_fw_ratio": 3.3851851851851853
+    }
+  },
+  "provenance_per_split_class": {
+    "train": {
+      "fixed_wing": {
+        "fixedwing": 625,
+        "VTOL": 355
+      },
+      "rotary_wing": {
+        "bare-numeric": 134,
+        "Cinewoop": 419,
+        "DJI_FPV": 367,
+        "fixedwing": 1,
+        "hexacopter": 475,
+        "Mavic": 443,
+        "octocopter": 269,
+        "Phantom": 406,
+        "Pluto": 210,
+        "Quadcopter": 500,
+        "VTOL": 4
+      }
+    },
+    "val": {
+      "fixed_wing": {
+        "fixedwing": 181,
+        "VTOL": 103
+      },
+      "rotary_wing": {
+        "bare-numeric": 38,
+        "Cinewoop": 115,
+        "DJI_FPV": 97,
+        "hexacopter": 133,
+        "Mavic": 123,
+        "octocopter": 75,
+        "Phantom": 119,
+        "Pluto": 62,
+        "Quadcopter": 151
+      }
+    },
+    "test": {
+      "fixed_wing": {
+        "fixedwing": 86,
+        "VTOL": 49
+      },
+      "rotary_wing": {
+        "bare-numeric": 17,
+        "Cinewoop": 62,
+        "DJI_FPV": 46,
+        "hexacopter": 64,
+        "Mavic": 64,
+        "octocopter": 39,
+        "Phantom": 59,
+        "Pluto": 34,
+        "Quadcopter": 72
+      }
+    }
+  },
+  "distinct_source_kinds": {
+    "fixed_wing": {
+      "fixedwing": 892,
+      "VTOL": 507
+    },
+    "rotary_wing": {
+      "bare-numeric": 189,
+      "Cinewoop": 596,
+      "DJI_FPV": 510,
+      "fixedwing": 1,
+      "hexacopter": 672,
+      "Mavic": 630,
+      "octocopter": 383,
+      "Phantom": 584,
+      "Pluto": 306,
+      "Quadcopter": 723,
+      "VTOL": 4
+    }
+  },
+  "within_split_diversity": {
+    "train": {
+      "total": 4208,
+      "unique_clusters": 4092,
+      "redundancy": 1.0283479960899315
+    },
+    "val": {
+      "total": 1197,
+      "unique_clusters": 1188,
+      "redundancy": 1.0075757575757576
+    },
+    "test": {
+      "total": 592,
+      "unique_clusters": 590,
+      "redundancy": 1.0033898305084745
+    }
+  },
+  "cross_split_leakage": {
+    "train_vs_val": {
+      "leaks": 50,
+      "class_mismatch_within_leaks": 2
+    },
+    "train_vs_test": {
+      "leaks": 35,
+      "class_mismatch_within_leaks": 0
+    },
+    "val_vs_test": {
+      "leaks": 3,
+      "class_mismatch_within_leaks": 0
+    }
+  },
+  "cross_split_examples": [
+    {
+      "split_a": "train",
+      "class_a": "fixed_wing",
+      "file_a": "fixedwing__393_jpg.rf.5ada35e7a5835ff7d44669137337a05a_0.jpg",
+      "split_b": "val",
+      "class_b": "fixed_wing",
+      "file_b": "fixedwing__361_jpg.rf.6c14070580e0fb0355902665a97a389d_0.jpg",
+      "hamming": 4
+    },
+    {
+      "split_a": "train",
+      "class_a": "fixed_wing",
+      "file_a": "fixedwing__43_jpg.rf.007e95d71c528c91ae5591dc4bd0a719_0.jpg",
+      "split_b": "val",
+      "class_b": "fixed_wing",
+      "file_b": "fixedwing__68_jpg.rf.3d68e6689cc7e61effe211e38d3013e9_0.jpg",
+      "hamming": 4
+    },
+    {
+      "split_a": "train",
+      "class_a": "fixed_wing",
+      "file_a": "fixedwing__564_jpg.rf.c35ea8e0f31ab86b331ff0b30724d04d_0.jpg",
+      "split_b": "val",
+      "class_b": "fixed_wing",
+      "file_b": "fixedwing__553_jpg.rf.55255f137edf353459c2963bd60760b3_0.jpg",
+      "hamming": 2
+    },
+    {
+      "split_a": "train",
+      "class_a": "fixed_wing",
+      "file_a": "fixedwing__681_jpg.rf.7fbf4c036c36f81619fe033d9aeae0b6_0.jpg",
+      "split_b": "val",
+      "class_b": "fixed_wing",
+      "file_b": "fixedwing__634_jpg.rf.f329e1b433e57f2ee0e9743634ff39fb_0.jpg",
+      "hamming": 4
+    },
+    {
+      "split_a": "train",
+      "class_a": "fixed_wing",
+      "file_a": "VTOL__127_jpg.rf.7c5e79082afa515084c546f12622d7d6_0.jpg",
+      "split_b": "val",
+      "class_b": "rotary_wing",
+      "file_b": "Pluto__293_png.rf.68d82219cfef4e995c3a2e1c310ad7c1_0.jpg",
+      "hamming": 4
+    },
+    {
+      "split_a": "train",
+      "class_a": "fixed_wing",
+      "file_a": "VTOL__332_jpg.rf.1254d475c7f302d594585a96f4719d08_0.jpg",
+      "split_b": "val",
+      "class_b": "fixed_wing",
+      "file_b": "VTOL__602_jpg.rf.d4e6263aee8c3ff7754f6422a69f51e6_0.jpg",
+      "hamming": 2
+    },
+    {
+      "split_a": "train",
+      "class_a": "fixed_wing",
+      "file_a": "VTOL__521_jpg.rf.e57610eb280c38e787c186423b554ad2_0.jpg",
+      "split_b": "val",
+      "class_b": "fixed_wing",
+      "file_b": "VTOL__465_jpg.rf.131c54ccdf0cb149e5891a51b5b1594d_0.jpg",
+      "hamming": 2
+    },
+    {
+      "split_a": "train",
+      "class_a": "rotary_wing",
+      "file_a": "Cinewoop__461_jpg.rf.2e22498204d1504e7ea5a77254eb3d85_0.jpg",
+      "split_b": "val",
+      "class_b": "rotary_wing",
+      "file_b": "Cinewoop__117_jpg.rf.bcdf6f1f0ac7e58277ba65d58f4145b9_0.jpg",
+      "hamming": 4
+    },
+    {
+      "split_a": "train",
+      "class_a": "rotary_wing",
+      "file_a": "Cinewoop__480_jpg.rf.657bc0f22c6d2c8a6041df9d2d2ce79d_0.jpg",
+      "split_b": "val",
+      "class_b": "rotary_wing",
+      "file_b": "Cinewoop__225_jpg.rf.e724593c3def78ba61484b64665d1bfc_0.jpg",
+      "hamming": 2
+    },
+    {
+      "split_a": "train",
+      "class_a": "rotary_wing",
+      "file_a": "DJI_FPV__205_jpg.rf.91a9f22f0850ba4ed3e46f3915244452_0.jpg",
+      "split_b": "val",
+      "class_b": "rotary_wing",
+      "file_b": "DJI_FPV__179_jpg.rf.ea1ae85514da5ed90c306dca251aaa32_0.jpg",
+      "hamming": 4
+    },
+    {
+      "split_a": "train",
+      "class_a": "rotary_wing",
+      "file_a": "DJI_FPV__219_jpg.rf.ad61f60c275c7f752e2327a339cb8f8a_0.jpg",
+      "split_b": "val",
+      "class_b": "rotary_wing",
+      "file_b": "DJI_FPV__472_jpg.rf.41c2b60bc5c10969012e600b1b34daa1_0.jpg",
+      "hamming": 4
+    },
+    {
+      "split_a": "train",
+      "class_a": "rotary_wing",
+      "file_a": "DJI_FPV__231_jpg.rf.10fb0eedb02d30401d7a65ace745fba7_0.jpg",
+      "split_b": "val",
+      "class_b": "rotary_wing",
+      "file_b": "DJI_FPV__124_jpg.rf.a24129dda134d40279f79b2db20a70a7_0.jpg",
+      "hamming": 4
+    }
+  ],
+  "samples_per_class_split": {
+    "train/fixed_wing": [
+      {
+        "name": "fixedwing__02_jpg.rf.f379f576a995612b9a78a2e99a8d6ac4_0.jpg",
+        "w": 640,
+        "h": 223,
+        "mode": "RGB",
+        "bytes": 24240
+      },
+      {
+        "name": "fixedwing__03_jpg.rf.09496b17230158d1ab215cea79351731_0.jpg",
+        "w": 336,
+        "h": 77,
+        "mode": "RGB",
+        "bytes": 7096
+      },
+      {
+        "name": "fixedwing__04_jpg.rf.f196a65bfc4fb6042485e93f435f53d2_0.jpg",
+        "w": 629,
+        "h": 622,
+        "mode": "RGB",
+        "bytes": 53885
+      }
+    ],
+    "train/rotary_wing": [
+      {
+        "name": "102_jpg.rf.e3a63bac0beb8b8e68f8dee7cc60e7d1_0.jpg",
+        "w": 640,
+        "h": 633,
+        "mode": "RGB",
+        "bytes": 75500
+      },
+      {
+        "name": "106_jpg.rf.fd7986ad276fdee3862306fe21e18543_0.jpg",
+        "w": 640,
+        "h": 640,
+        "mode": "RGB",
+        "bytes": 80528
+      },
+      {
+        "name": "107_jpg.rf.ac1e29b82c041915e9d339c60fba8e42_0.jpg",
+        "w": 294,
+        "h": 198,
+        "mode": "RGB",
+        "bytes": 12061
+      }
+    ],
+    "val/fixed_wing": [
+      {
+        "name": "fixedwing__119_jpg.rf.48b74a9ba94ca42238e2ec9d9e2a5298_0.jpg",
+        "w": 258,
+        "h": 302,
+        "mode": "RGB",
+        "bytes": 13745
+      },
+      {
+        "name": "fixedwing__11_jpg.rf.0743a4fcfdf0fa6d4e0ea215c78b2b7d_0.jpg",
+        "w": 640,
+        "h": 640,
+        "mode": "RGB",
+        "bytes": 48720
+      },
+      {
+        "name": "fixedwing__121_jpg.rf.577c2f0df25a50fcfcb360afd711408e_0.jpg",
+        "w": 640,
+        "h": 283,
+        "mode": "RGB",
+        "bytes": 24545
+      }
+    ],
+    "val/rotary_wing": [
+      {
+        "name": "101_jpg.rf.b4a580f4beaae14cbd7d6ee06f2ba9da_0.jpg",
+        "w": 640,
+        "h": 472,
+        "mode": "RGB",
+        "bytes": 49359
+      },
+      {
+        "name": "130_jpg.rf.ccee7b69e582b76213981a40c042bd6e_0.jpg",
+        "w": 544,
+        "h": 269,
+        "mode": "RGB",
+        "bytes": 32458
+      },
+      {
+        "name": "149_jpg.rf.86531301be46d23d8cd21d7377f6d045_0.jpg",
+        "w": 505,
+        "h": 315,
+        "mode": "RGB",
+        "bytes": 48426
+      }
+    ],
+    "test/fixed_wing": [
+      {
+        "name": "fixedwing__108_jpg.rf.d1ccb922c90538fcbbe6e186d136e291_0.jpg",
+        "w": 640,
+        "h": 314,
+        "mode": "RGB",
+        "bytes": 23880
+      },
+      {
+        "name": "fixedwing__114_jpg.rf.fc59cf4497b1eff0493a723dcdf8e76c_0.jpg",
+        "w": 640,
+        "h": 326,
+        "mode": "RGB",
+        "bytes": 25518
+      },
+      {
+        "name": "fixedwing__135_jpg.rf.ce597a3642e340589457e0e7453e6586_0.jpg",
+        "w": 640,
+        "h": 264,
+        "mode": "RGB",
+        "bytes": 24622
+      }
+    ],
+    "test/rotary_wing": [
+      {
+        "name": "10_jpg.rf.7741f74653aeab0d9a995bce7cd1fb32_0.jpg",
+        "w": 640,
+        "h": 640,
+        "mode": "RGB",
+        "bytes": 54449
+      },
+      {
+        "name": "116_jpg.rf.24f959672f3851166a6cd13ed3c4c5a4_0.jpg",
+        "w": 634,
+        "h": 464,
+        "mode": "RGB",
+        "bytes": 57868
+      },
+      {
+        "name": "122_jpg.rf.cf34f876ba8a8a4160cce6e920fdd3c0_0.jpg",
+        "w": 640,
+        "h": 437,
+        "mode": "RGB",
+        "bytes": 45012
+      }
+    ]
+  },
+  "wall_seconds": 38.621962547302246
+}

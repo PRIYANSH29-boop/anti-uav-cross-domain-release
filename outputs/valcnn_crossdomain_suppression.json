@@ -1,0 +1,178 @@
+{
+  "dataset": "kakitamedia drone-shot birds (MIT-licensed)",
+  "annotation_file_used": "<PROJECT_ROOT>\\datasets\\crossdomain_bird_test\\annotations\\train.json",
+  "note": "val.json references subfolders not present on disk; on-disk subfolders (12/14/36/45/106) match train.json. Same dataset, different split label \u2014 train.json is the only resolvable file for the images we have.",
+  "yolo_pt": "<PROJECT_ROOT>\\models\\yolo11s_combined_960_seed42_best.pt",
+  "valcnn_pt": "<PROJECT_ROOT>\\models\\valcnn_resnet18_best.pt",
+  "yolo_conf": 0.25,
+  "yolo_imgsz": 960,
+  "pad_frac": 0.1,
+  "bird_overlap_iou": 0.1,
+  "phash_hamming_threshold": 5,
+  "input_size": 128,
+  "sample_limit": 500,
+  "seed": 42,
+  "n_images_sampled": 500,
+  "step1_fp_harvest": {
+    "n_images_with_any_det": 77,
+    "n_fp_detections": 82,
+    "bird_confirmed_fps": 75,
+    "background_fps": 7,
+    "bird_fp_label_dist": {
+      "crow": 38,
+      "hawk": 25,
+      "wild bird": 12
+    }
+  },
+  "step2_leak_check": {
+    "phash_threshold": 5,
+    "total_leaks": 4,
+    "leaks_to_A_drone": 1,
+    "leaks_to_A_bird": 3,
+    "clean_crops": 78
+  },
+  "step3_suppression": {
+    "n_total": 78,
+    "at_0_5": {
+      "overall_suppression": 0.6282051282051282,
+      "suppressed": 49,
+      "n": 78,
+      "bird_confirmed": {
+        "suppression": 0.6619718309859155,
+        "suppressed": 47,
+        "n": 71
+      },
+      "background": {
+        "suppression": 0.2857142857142857,
+        "suppressed": 2,
+        "n": 7
+      },
+      "per_bird_label": {
+        "wild bird": {
+          "suppression": 0.1,
+          "suppressed": 1,
+          "n": 10
+        },
+        "hawk": {
+          "suppression": 0.76,
+          "suppressed": 19,
+          "n": 25
+        },
+        "crow": {
+          "suppression": 0.75,
+          "suppressed": 27,
+          "n": 36
+        }
+      }
+    },
+    "at_operating": {
+      "threshold": 0.837,
+      "overall_suppression": 0.717948717948718,
+      "suppressed": 56,
+      "n": 78,
+      "bird_confirmed": {
+        "suppression": 0.7323943661971831,
+        "suppressed": 52,
+        "n": 71
+      },
+      "background": {
+        "suppression": 0.5714285714285714,
+        "suppressed": 4,
+        "n": 7
+      },
+      "per_bird_label": {
+        "wild bird": {
+          "suppression": 0.1,
+          "suppressed": 1,
+          "n": 10
+        },
+        "hawk": {
+          "suppression": 0.92,
+          "suppressed": 23,
+          "n": 25
+        },
+        "crow": {
+          "suppression": 0.7777777777777778,
+          "suppressed": 28,
+          "n": 36
+        }
+      }
+    },
+    "score_histogram": [
+      {
+        "lo": 0.0,
+        "hi": 0.1,
+        "n": 40
+      },
+      {
+        "lo": 0.1,
+        "hi": 0.2,
+        "n": 2
+      },
+      {
+        "lo": 0.2,
+        "hi": 0.3,
+        "n": 1
+      },
+      {
+        "lo": 0.3,
+        "hi": 0.4,
+        "n": 1
+      },
+      {
+        "lo": 0.4,
+        "hi": 0.5,
+        "n": 5
+      },
+      {
+        "lo": 0.5,
+        "hi": 0.6,
+        "n": 0
+      },
+      {
+        "lo": 0.6,
+        "hi": 0.7,
+        "n": 4
+      },
+      {
+        "lo": 0.7,
+        "hi": 0.8,
+        "n": 2
+      },
+      {
+        "lo": 0.8,
+        "hi": 0.837,
+        "n": 1
+      },
+      {
+        "lo": 0.837,
+        "hi": 0.9,
+        "n": 2
+      },
+      {
+        "lo": 0.9,
+        "hi": 1.000001,
+        "n": 20
+      }
+    ],
+    "score_stats": {
+      "mean": 0.3824511468410492,
+      "median": 0.0888976901769638,
+      "p05": 2.849889142453321e-07,
+      "p25": 3.9275466406252235e-05,
+      "p75": 0.904353678226471,
+      "p95": 0.9994168281555176,
+      "min": 6.560047616233078e-09,
+      "max": 0.9999669790267944
+    }
+  },
+  "step4_verdict": {
+    "in_domain_baseline_at_operating": 1.0,
+    "crossdomain_suppression_at_0_5": 0.6282051282051282,
+    "crossdomain_suppression_at_operating": 0.717948717948718,
+    "delta_pp_vs_baseline_at_operating": -28.205128205128204,
+    "label": "MIXED",
+    "message": "Cross-domain bird-suppression in the 70-90% band. ValCNN partially generalises but degrades materially on novel birds. Multi-source negatives would improve robustness."
+  },
+  "wall_seconds": 222.19063186645508
+}

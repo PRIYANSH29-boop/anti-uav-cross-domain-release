@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code or the frozen splits, please cite the paper below."
+title: "Cross-Domain Evaluation of a Cascaded Anti-UAV Detection System: Why Some Stages Generalise and Others Collapse"
+type: software
+authors:
+  - family-names: Patel
+    given-names: Priyansh
+    affiliation: "School of Architecture, Computing and Engineering, University of East London"
+  - family-names: Hammad
+    given-names: Rawad
+    affiliation: "School of Architecture, Computing and Engineering, University of East London"
+  - family-names: Berardinelli
+    given-names: Nabeela
+    affiliation: "School of Architecture, Computing and Engineering, University of East London"
+  - family-names: Qazi
+    given-names: Nadeem
+    affiliation: "School of Architecture, Computing and Engineering, University of East London"
+license: MIT
+repository-code: "https://github.com/PRIYANSH29-boop/anti-uav-cross-domain"
+preferred-citation:
+  type: conference-paper
+  title: "Cross-Domain Evaluation of a Cascaded Anti-UAV Detection System: Why Some Stages Generalise and Others Collapse"
+  authors:
+    - family-names: Patel
+      given-names: Priyansh
+    - family-names: Hammad
+      given-names: Rawad
+    - family-names: Berardinelli
+      given-names: Nabeela
+    - family-names: Qazi
+      given-names: Nadeem
+  collection-title: "AI-2026, 46th SGAI International Conference on Artificial Intelligence"
+  year: 2026

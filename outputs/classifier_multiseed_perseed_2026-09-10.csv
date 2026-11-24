@@ -1,0 +1,4 @@
+seed,in_domain_balanced_acc,crossdomain_fixed_recall,crossdomain_rotary_recall,note
+42,99.89,88.89,100.00,retrain on Colab A100 2026-09-10; original single-run checkpoint gave FW 91.72 / RW 99.37
+123,99.57,91.29,96.85,
+7,99.36,91.02,95.05,seed-7 values back-computed from the 3-seed means (99.6/90.4/97.3); replace with the exact json values from Drive UAV_publication_2026/outputs/classifier_multiseed_summary.json

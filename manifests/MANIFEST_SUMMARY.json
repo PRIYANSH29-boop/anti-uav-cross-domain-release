@@ -1,0 +1,36 @@
+{
+  "combined_orig_plus_merged_yolo": {
+    "train": {
+      "n": 3822,
+      "manifest": "manifests/combined_orig_plus_merged_yolo_train.txt",
+      "list_sha256_16": "f919fa7a7d708b08"
+    },
+    "val": {
+      "n": 1133,
+      "manifest": "manifests/combined_orig_plus_merged_yolo_val.txt",
+      "list_sha256_16": "23da7ea2940e45ea"
+    },
+    "test": {
+      "n": 558,
+      "manifest": "manifests/combined_orig_plus_merged_yolo_test.txt",
+      "list_sha256_16": "c974af0df18419cd"
+    }
+  },
+  "valcnn": {
+    "train": {
+      "n": 1583,
+      "manifest": "manifests/valcnn_train.txt",
+      "list_sha256_16": "34d4a763dc8e23bc"
+    },
+    "val": {
+      "n": 452,
+      "manifest": "manifests/valcnn_val.txt",
+      "list_sha256_16": "eee38443e169f431"
+    },
+    "test": {
+      "n": 228,
+      "manifest": "manifests/valcnn_test.txt",
+      "list_sha256_16": "e04311a834bac89b"
+    }
+  }
+}

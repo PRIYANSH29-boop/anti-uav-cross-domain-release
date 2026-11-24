@@ -1,0 +1,36 @@
+# ---- Big artifacts (host separately, not on GitHub) ----
+datasets/
+cnn/
+*.pt
+*.pth
+*.zip
+*.npz
+*.onnx
+*.ckpt
+*.pkl
+
+# ---- Raw run dumps ----
+results/
+
+# ---- Archived / scratch ----
+_archive_pre_session10/
+_audit_archive/
+_colab_packages/
+archive/
+outputs/alerts/
+outputs/database/
+outputs/test_screenshots/
+outputs/test_reports/
+
+# ---- Python ----
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# ---- Local tool config (personal) ----
+.claude/
+
+# ---- OS / misc ----
+.DS_Store
+*.log

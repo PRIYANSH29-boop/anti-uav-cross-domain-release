@@ -1,0 +1,47 @@
+{
+  "probe": "efficientnetb0_rw_probe",
+  "date": "2026-05-26",
+  "model": "<PROJECT_ROOT>\\models\\efficientnetb0_drone_best.pth",
+  "dataset": "halmstad_v_yolo",
+  "dataset_desc": "Halmstad visible \u2014 DJI quadcopter surveillance (~2.2k images)",
+  "dataset_format": "YOLO",
+  "step0_stats": {
+    "total_boxes": 2255,
+    "unique_images": 2255,
+    "filtered_boxes": 317,
+    "min": 13.2,
+    "median": 33.8,
+    "mean": 37.0,
+    "max": 170.7,
+    "lt20": 65,
+    "b20_49": 1873,
+    "b50_99": 313,
+    "b100p": 4,
+    "pct_ge50": 14.1,
+    "gate_pass": false,
+    "gate_pass_filtered": true
+  },
+  "step0_boxes_used": 317,
+  "step1_leaked": 0,
+  "step1_novel": 317,
+  "step2_total_classified": 317,
+  "step2_predictions": {
+    "fixed_wing": 2,
+    "rotary_wing": 315,
+    "unknown": 0
+  },
+  "step2_rw_recall": 99.37,
+  "step2_unknown_fired": false,
+  "step2_confidence_stats": {
+    "min": 0.5532,
+    "median": 0.9279,
+    "mean": 0.8939,
+    "max": 0.9925
+  },
+  "step3_verdict": "genuine_discrimination",
+  "step3_comparison": {
+    "fw_probe_recall": 91.7,
+    "rw_probe_recall": 99.37
+  },
+  "step3_unknown_dead": true
+}

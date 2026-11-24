@@ -1,0 +1,98 @@
+{
+  "experiment": "cascade_ablation",
+  "description": "Does ValCNN veto earn its place vs detector alone?",
+  "configs": {
+    "yolo_conf": 0.35,
+    "yolo_imgsz": 960,
+    "iou_match_threshold": 0.5,
+    "valcnn_thresholds": [
+      0.5,
+      0.837
+    ],
+    "pad_frac": 0.1
+  },
+  "drone_set": {
+    "dataset": "final_4087_deduped_yolo/test (DUT held-out)",
+    "n_images": 336,
+    "total_gt_boxes": 351,
+    "total_yolo_detections": 347,
+    "total_true_positives": 337,
+    "per_threshold": {
+      "0.5": {
+        "threshold": 0.5,
+        "total_tp": 337,
+        "survivors": 337,
+        "killed": 0,
+        "retention_pct": 100.0,
+        "cost_pct": 0.0
+      },
+      "0.837": {
+        "threshold": 0.837,
+        "total_tp": 337,
+        "survivors": 337,
+        "killed": 0,
+        "retention_pct": 100.0,
+        "cost_pct": 0.0
+      }
+    }
+  },
+  "bird_set": {
+    "dataset": "valcnn/crossdomain_neg_raw (kakitamedia bird YOLO FPs)",
+    "total_crops": 82,
+    "pipeline_matched_crops": 64,
+    "harvest_conf": 0.25,
+    "filter_conf": 0.35,
+    "per_threshold": {
+      "0.5": {
+        "threshold": 0.5,
+        "pipeline_matched": {
+          "n_false_alarms": 64,
+          "survivors": 22,
+          "suppressed": 42,
+          "suppression_pct": 65.62
+        },
+        "full_set_conf025": {
+          "n_false_alarms": 82,
+          "survivors": 31,
+          "suppressed": 51,
+          "suppression_pct": 62.2
+        }
+      },
+      "0.837": {
+        "threshold": 0.837,
+        "pipeline_matched": {
+          "n_false_alarms": 64,
+          "survivors": 17,
+          "suppressed": 47,
+          "suppression_pct": 73.44
+        },
+        "full_set_conf025": {
+          "n_false_alarms": 82,
+          "survivors": 24,
+          "suppressed": 58,
+          "suppression_pct": 70.73
+        }
+      }
+    }
+  },
+  "tradeoff": {
+    "0.5": {
+      "false_alarm_suppression_pct": 65.62,
+      "real_drone_retention_pct": 100.0,
+      "real_drone_cost_pct": 0.0,
+      "verdict": "The cascade suppresses 65.6% of false alarms at a cost of 0.0% of real drones."
+    },
+    "0.837": {
+      "false_alarm_suppression_pct": 73.44,
+      "real_drone_retention_pct": 100.0,
+      "real_drone_cost_pct": 0.0,
+      "verdict": "The cascade suppresses 73.4% of false alarms at a cost of 0.0% of real drones."
+    }
+  },
+  "honest_notes": [
+    "DUT detection mAP ~0.507; retention measured on TPs only (IoU>=0.5), isolating ValCNN effect from YOLO misses.",
+    "Bird set is cross-domain (kakitamedia novel species) \u2014 realistic suppression, not inflated in-domain 100%.",
+    "Bird crops harvested at conf>=0.25; primary results filtered to conf>=0.35 to match pipeline."
+  ],
+  "wall_seconds": 111.6
+}

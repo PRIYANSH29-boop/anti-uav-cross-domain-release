@@ -1,0 +1,17 @@
+# Python dependencies for the evaluation scripts
+# Install with: pip install -r requirements.txt
+
+# Core ML
+torch==2.11.0
+torchvision==0.26.0
+
+# Computer vision
+opencv-python==4.11.0.86
+ultralytics==8.4.27
+sahi==0.11.36
+Pillow==12.1.1
+
+# Data / numerics
+numpy==2.2.6
+pandas==2.3.3
+tqdm==4.67.3

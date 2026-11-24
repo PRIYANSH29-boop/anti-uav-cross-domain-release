@@ -1,0 +1,167 @@
+{
+  "model_pt": "<PROJECT_ROOT>\\models\\valcnn_resnet18_best.pt",
+  "A_dir": "<PROJECT_ROOT>\\datasets\\valcnn\\train\\drone",
+  "B_dir": "<PROJECT_ROOT>\\datasets\\combined_orig_plus_merged_yolo",
+  "pad_frac": 0.1,
+  "phash_hamming_threshold": 5,
+  "input_size": 128,
+  "thresholds": {
+    "default": 0.5,
+    "operating": 0.837
+  },
+  "step1_leak_check": {
+    "B_total": 5725,
+    "near_dup_to_A_hamming_le_5": 1184,
+    "clean_novel": 4541,
+    "hash_failed": 0,
+    "phash_threshold": 5,
+    "A_total": 1042
+  },
+  "step2_novel_set": {
+    "novel_total": 4541,
+    "novel_by_source": {
+      "det_fly": 475,
+      "halmstad_v": 67,
+      "orig": 2470,
+      "tib_net": 1529
+    },
+    "near_dup_by_source": {
+      "orig": 1088,
+      "tib_net": 96
+    }
+  },
+  "step3_retention": {
+    "novel_total": 4541,
+    "at_0_5": {
+      "overall_retention": 0.9715921603171108,
+      "kept": 4412,
+      "n": 4541,
+      "by_source": {
+        "det_fly": {
+          "retention": 0.9578947368421052,
+          "kept": 455,
+          "n": 475
+        },
+        "halmstad_v": {
+          "retention": 0.9850746268656716,
+          "kept": 66,
+          "n": 67
+        },
+        "orig": {
+          "retention": 0.9951417004048583,
+          "kept": 2458,
+          "n": 2470
+        },
+        "tib_net": {
+          "retention": 0.9372138652714193,
+          "kept": 1433,
+          "n": 1529
+        }
+      }
+    },
+    "at_operating": {
+      "threshold": 0.837,
+      "overall_retention": 0.9447258313146883,
+      "kept": 4290,
+      "n": 4541,
+      "by_source": {
+        "det_fly": {
+          "retention": 0.8905263157894737,
+          "kept": 423,
+          "n": 475
+        },
+        "halmstad_v": {
+          "retention": 0.9850746268656716,
+          "kept": 66,
+          "n": 67
+        },
+        "orig": {
+          "retention": 0.9890688259109311,
+          "kept": 2443,
+          "n": 2470
+        },
+        "tib_net": {
+          "retention": 0.8881621975147155,
+          "kept": 1358,
+          "n": 1529
+        }
+      }
+    },
+    "score_histogram": [
+      {
+        "lo": 0.0,
+        "hi": 0.1,
+        "n": 71
+      },
+      {
+        "lo": 0.1,
+        "hi": 0.2,
+        "n": 16
+      },
+      {
+        "lo": 0.2,
+        "hi": 0.3,
+        "n": 11
+      },
+      {
+        "lo": 0.3,
+        "hi": 0.4,
+        "n": 13
+      },
+      {
+        "lo": 0.4,
+        "hi": 0.5,
+        "n": 18
+      },
+      {
+        "lo": 0.5,
+        "hi": 0.6,
+        "n": 24
+      },
+      {
+        "lo": 0.6,
+        "hi": 0.7,
+        "n": 35
+      },
+      {
+        "lo": 0.7,
+        "hi": 0.8,
+        "n": 38
+      },
+      {
+        "lo": 0.8,
+        "hi": 0.837,
+        "n": 25
+      },
+      {
+        "lo": 0.837,
+        "hi": 0.9,
+        "n": 50
+      },
+      {
+        "lo": 0.9,
+        "hi": 1.000001,
+        "n": 4240
+      }
+    ],
+    "score_stats": {
+      "mean": 0.9626561999320984,
+      "median": 0.9994506239891052,
+      "p05": 0.8054657578468323,
+      "p25": 0.9974440336227417,
+      "p75": 0.9998844861984253,
+      "p95": 0.9999904632568359,
+      "min": 9.864886578725418e-07,
+      "max": 1.0
+    }
+  },
+  "step4_verdict": {
+    "in_domain_baseline_at_operating": 0.9866,
+    "novel_retention_at_0_5": 0.9715921603171108,
+    "novel_retention_at_operating": 0.9447258313146883,
+    "delta_pp_vs_baseline_at_operating": -4.187416868531169,
+    "label": "OVER-TUNED",
+    "message": "Novel retention < 95% at the deployment operating point. ValCNN is over-tuned to its training-drone distribution and would wrongly reject legitimate detections from sources it has not seen. This is a limitation."
+  },
+  "wall_seconds": 264.70033621788025
+}

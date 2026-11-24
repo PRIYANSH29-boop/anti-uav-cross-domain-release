@@ -1,0 +1,192 @@
+{
+  "dataset_root": "<PROJECT_ROOT>\\_archive_pre_session10\\datasets\\drone_type_crops",
+  "model_pt": "<PROJECT_ROOT>\\models\\efficientnetb0_drone_best.pth",
+  "phash_hamming_threshold": 5,
+  "input_size": 224,
+  "class_names": [
+    "fixed_wing",
+    "rotary_wing",
+    "unknown"
+  ],
+  "dissertation_headline_n": 598,
+  "dissertation_headline_acc": 0.995,
+  "step1_leaks": {
+    "test_total": 592,
+    "leaked_test_crops": 23,
+    "leaked_pct": 0.03885135135135135,
+    "class_mismatch_leaks": 0
+  },
+  "step2_test_sets": {
+    "original_592": {
+      "n": 592,
+      "fixed_wing": 135,
+      "rotary_wing": 457
+    },
+    "deleaked": {
+      "n": 569,
+      "fixed_wing": 130,
+      "rotary_wing": 439,
+      "removed_fw": 5,
+      "removed_rw": 18
+    }
+  },
+  "step3_eval": {
+    "original_592": {
+      "label": "original_592",
+      "n": 592,
+      "n_fixed_wing": 135,
+      "n_rotary_wing": 457,
+      "n_unknown_gt": 0,
+      "correct": 589,
+      "overall_accuracy": 0.9949324324324325,
+      "wilson_95ci_lo": 0.9852077228864491,
+      "wilson_95ci_hi": 0.9982751356450801,
+      "balanced_accuracy": 0.9967177242888403,
+      "per_class": {
+        "fixed_wing": {
+          "support": 135,
+          "tp": 135,
+          "fp": 3,
+          "fn": 0,
+          "precision": 0.9782608695652174,
+          "recall": 1.0,
+          "f1": 0.989010989010989
+        },
+        "rotary_wing": {
+          "support": 457,
+          "tp": 454,
+          "fp": 0,
+          "fn": 3,
+          "precision": 1.0,
+          "recall": 0.9934354485776805,
+          "f1": 0.9967069154774972
+        },
+        "unknown": {
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          135,
+          0,
+          0
+        ],
+        [
+          3,
+          454,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_matrix_rows": [
+        "fixed_wing",
+        "rotary_wing",
+        "unknown"
+      ],
+      "confusion_matrix_cols": [
+        "fixed_wing",
+        "rotary_wing",
+        "unknown"
+      ],
+      "predicted_unknown_count": 0,
+      "inference_seconds": 18.181087732315063
+    },
+    "deleaked": {
+      "label": "deleaked",
+      "n": 569,
+      "n_fixed_wing": 130,
+      "n_rotary_wing": 439,
+      "n_unknown_gt": 0,
+      "correct": 566,
+      "overall_accuracy": 0.9947275922671354,
+      "wilson_95ci_lo": 0.9846143316896847,
+      "wilson_95ci_hi": 0.9982053517969895,
+      "balanced_accuracy": 0.9965831435079726,
+      "per_class": {
+        "fixed_wing": {
+          "support": 130,
+          "tp": 130,
+          "fp": 3,
+          "fn": 0,
+          "precision": 0.9774436090225563,
+          "recall": 1.0,
+          "f1": 0.988593155893536
+        },
+        "rotary_wing": {
+          "support": 439,
+          "tp": 436,
+          "fp": 0,
+          "fn": 3,
+          "precision": 1.0,
+          "recall": 0.9931662870159453,
+          "f1": 0.9965714285714287
+        },
+        "unknown": {
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          130,
+          0,
+          0
+        ],
+        [
+          3,
+          436,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_matrix_rows": [
+        "fixed_wing",
+        "rotary_wing",
+        "unknown"
+      ],
+      "confusion_matrix_cols": [
+        "fixed_wing",
+        "rotary_wing",
+        "unknown"
+      ],
+      "predicted_unknown_count": 0,
+      "inference_seconds": 16.94440197944641
+    }
+  },
+  "step4_summary": {
+    "dissertation_acc": 0.995,
+    "original_592_raw_acc": 0.9949324324324325,
+    "original_592_balanced_acc": 0.9967177242888403,
+    "deleaked_raw_acc": 0.9947275922671354,
+    "deleaked_balanced_acc": 0.9965831435079726,
+    "deleak_impact_pp": -0.020484016529709326,
+    "deleaked_minus_dissertation_pp": -0.027240773286463238,
+    "majority_baseline_on_deleaked": 0.7715289982425307,
+    "remaining_caveats": [
+      "Still single-source (Roboflow drone-detect-suvzw)",
+      "3.3-3.4x RW:FW class skew; report balanced accuracy alongside raw",
+      "Unknown class has zero GT in test (3-output head with class 2 inactive)",
+      "Cross-domain (non-Roboflow) test is the next experiment"
+    ]
+  },
+  "wall_seconds": 58.52404737472534
+}

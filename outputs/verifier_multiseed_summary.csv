@@ -1,0 +1,5 @@
+metric,mean,std,n_seeds,n_samples
+In-domain drone retention @0.5 (%),99.35,0.03,3,
+In-domain bird suppression @0.5 (%),96.0,1.79,3,
+CUB-200 suppression @0.5 (%),25.61,9.05,3,233
+FBD-SV-2024 suppression @0.5 (%),nan,0.0,0,
